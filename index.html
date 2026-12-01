@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kids 8</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Kids 8</h1>
+    <p>Eight fun, safe videos for curious kids</p>
+  </header>
+
+  <main id="video-grid" class="video-grid" aria-live="polite"></main>
+
+  <template id="video-card-template">
+    <article class="video-card">
+      <a class="thumbnail-link" target="_blank" rel="noopener noreferrer">
+        <img class="thumbnail" alt="">
+        <span class="play">▶</span>
+      </a>
+      <div class="video-info">
+        <h2 class="title"></h2>
+        <p class="description"></p>
+        <a class="watch-link" target="_blank" rel="noopener noreferrer">Watch video</a>
+      </div>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
